@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "id": "A1",
+      "url": "https://www.jiachengen.com/custom-metal-enclosure-manufacturer-china",
+      "site": "jiachengen.com",
+      "note": "签样后量产 15–25 个工作日",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "A2",
+      "url": "https://mekanfab.com/",
+      "site": "mekanfab.com",
+      "note": "图纸批准后量产 10–30 天",
+      "start": 1,
+      "work": 0
+    },
+    {
+      "id": "A3",
+      "url": "https://www.aochuang-electric.com/sheet-metal/custom-metal-enclosure-fabrication.html",
+      "site": "aochuang-electric.com",
+      "note": "打样 5–10 个工作日",
+      "start": 0,
+      "work": 1
+    },
+    {
+      "id": "A4",
+      "url": "https://www.zntmetal.com/sheet-metal-fabrication/industrial-enclosures-and-housings/",
+      "site": "zntmetal.com",
+      "note": "标准样件 10–20 个工作日",
+      "start": 0,
+      "work": 1
+    },
+    {
+      "id": "A5",
+      "url": "https://www.qdthyhmetalfab.com/custom-sheet-metal-parts/custom-sheet-metal-panels-machine-enclosure.html",
+      "site": "qdthyhmetalfab.com",
+      "note": "样件与量产分别列天数¹",
+      "start": 0,
+      "work": 0
+    },
+    {
+      "id": "B1",
+      "url": "https://zhypacking.com/products/paper-boxes/folding-cartons/",
+      "site": "zhypacking.com",
+      "note": "结构确认后打样约 7 个工作日",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "B2",
+      "url": "https://dekunhk.com/collections/folding-cartons/",
+      "site": "dekunhk.com",
+      "note": "规格与稿件批准后打样 7 个工作日",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "B3",
+      "url": "https://artfulpack.com/folding-cartons",
+      "site": "artfulpack.com",
+      "note": "稿件与样品确认后生产约 15 天",
+      "start": 1,
+      "work": 0
+    },
+    {
+      "id": "B4",
+      "url": "https://www.vigorpackaging.com/custom-folding-cartons",
+      "site": "vigorpackaging.com",
+      "note": "签样与定稿后量产约 7–15 个工作日",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "B5",
+      "url": "https://www.boxeschina.com/products/custom-folding-box",
+      "site": "boxeschina.com",
+      "note": "批准后生产 10–20 个工作日",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "C1",
+      "url": "https://www.cnclathing.com/about-us",
+      "site": "cnclathing.com",
+      "note": "图纸批准后常规订单 7–15 天发货",
+      "start": 1,
+      "work": 1
+    },
+    {
+      "id": "C2",
+      "url": "https://orangeseacnc.com/services/prototype-cnc-machining",
+      "site": "orangeseacnc.com",
+      "note": "零件 5–10 天",
+      "start": 0,
+      "work": 0
+    },
+    {
+      "id": "C3",
+      "url": "https://meilimachining.com/prototype-machining-services",
+      "site": "meilimachining.com",
+      "note": "一般样件 7–20 天",
+      "start": 0,
+      "work": 0
+    },
+    {
+      "id": "C4",
+      "url": "https://www.cnc-cnc.com/en/",
+      "site": "cnc-cnc.com",
+      "note": "样件通常 5 天内发货",
+      "start": 0,
+      "work": 0
+    },
+    {
+      "id": "C5",
+      "url": "https://chinacncprototype.com/",
+      "site": "chinacncprototype.com",
+      "note": "简单件约 3 天发货",
+      "start": 0,
+      "work": 0
+    }
+  ],
+  "qs": [
+    "custom sheet metal enclosures China prototype lead time minimum order quantity factory",
+    "custom folding cartons China minimum order quantity per design sample lead time manufacturer",
+    "China CNC machining prototype minimum order quantity tolerances lead time manufacturer"
+  ]
+}
