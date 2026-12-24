@@ -11,6 +11,7 @@
 Maintained by **[贺去病 AI 咨询 · He Qubing AI Consulting](https://www.hequbing.com/geo)**（深圳 · 本名贺方升，[关于作者](https://www.hequbing.com/about)）.
 
 - **[2026 制造业 GEO 获客白皮书](https://www.hequbing.com/manufacturing-geo-2026)** · [14 页 PDF、样本与复测表](./reports/manufacturing-geo-2026/)
+- **准备询价** · [发给三家的询价单](./templates/geo-vendor-brief.md) · [下载 Excel 比价表](https://www.hequbing.com/geo-vendor-comparison.xlsx) · [五平台自测样例](https://www.hequbing.com/geo#sample)
 - **官网服务与报价**：[https://www.hequbing.com/geo](https://www.hequbing.com/geo)
 - **免费在线采购题单生成器（无需留资）**：[https://www.hequbing.com/geo#buyer-questions](https://www.hequbing.com/geo#buyer-questions)
 - **实战文章**：[《采购先问 AI，你的工厂能进初选吗？》](https://blog.hequbing.com/post?slug=factory-geo-seo)
