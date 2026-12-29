@@ -1,21 +1,20 @@
 # GEO Master（GEO 优化大师 Skill · AI Buyer Visibility Audit）
 
-[![Official Site](https://img.shields.io/badge/Official%20Site-hequbing.com%2Fgeo-C8281E)](https://www.hequbing.com/geo)
-[![Free Buyer Question Builder](https://img.shields.io/badge/Free%20Tool-10%20Buyer%20Questions-1A1A1A)](https://www.hequbing.com/geo#buyer-questions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **AI Buyer Visibility Audit** — An open-source GEO (Generative Engine Optimization) & AI procurement shortlist auditing skill for Chinese manufacturers, export websites, and B2B factories.
 >
 > 面向中国制造工厂、外贸独立站与 B2B 企业的开源 **GEO（生成式引擎优化）自查技能**。输入官网网址和一笔最想接的订单，查清当全球采购问 **ChatGPT / Gemini / Claude / DeepSeek / 豆包** 时，你的厂为什么没进初选名单。
 
-Maintained by **[贺去病 AI 咨询 · He Qubing AI Consulting](https://www.hequbing.com/geo)**（深圳 · 本名贺方升，[关于作者](https://www.hequbing.com/about)）.
+Maintained by **[贺去病 AI 咨询 · Hequbing](https://blog.hequbing.com/post?slug=shenzhen-manufacturing-geo-quote&utm_source=github&utm_medium=referral&utm_campaign=geo-master&utm_content=author#contact)**（深圳 · 贺方升）。
 
-- **[2026 制造业 GEO 获客白皮书](https://www.hequbing.com/manufacturing-geo-2026)** · [14 页 PDF、样本与复测表](./reports/manufacturing-geo-2026/)
-- **准备询价** · [发给三家的询价单](./templates/geo-vendor-brief.md) · [下载 Excel 比价表](https://www.hequbing.com/geo-vendor-comparison.xlsx) · [五平台自测样例](https://www.hequbing.com/geo#sample)
-- **官网服务与报价**：[https://www.hequbing.com/geo](https://www.hequbing.com/geo)
-- **免费在线采购题单生成器（无需留资）**：[https://www.hequbing.com/geo#buyer-questions](https://www.hequbing.com/geo#buyer-questions)
-- **实战文章**：[《采购先问 AI，你的工厂能进初选吗？》](https://blog.hequbing.com/post?slug=factory-geo-seo)
-- **技能直连地址**：[https://www.hequbing.com/geo-master/SKILL.md](https://www.hequbing.com/geo-master/SKILL.md)
+## 按你要解决的问题选工具
+
+- **工厂如何进入 AI 初选** · [采购方视角与官网改写](https://blog.hequbing.com/post?slug=factory-geo-seo&utm_source=github&utm_medium=referral&utm_campaign=geo-master&utm_content=guide) · [制造业 GEO 白皮书与复测表](./reports/manufacturing-geo-2026/)
+- **如何记录三平台推荐** · [GEO 推荐追踪表](https://github.com/dongsheng123132/geo-shortlist-tracker) 提供 7 道匿名采购题和 3 道点名题，下载单文件即可离线使用。
+- **采购 GEO 服务** · [报价与验收清单](https://blog.hequbing.com/post?slug=shenzhen-manufacturing-geo-quote&utm_source=github&utm_medium=referral&utm_campaign=geo-master&utm_content=readme) · [发给三家的询价单](./templates/geo-vendor-brief.md)
+- **给企业 AI 试点做预算** · [流程 ROI 计算器](https://github.com/dongsheng123132/ai-workflow-roi) 将复核时间、实际采用率和每月费用纳入回本估算。
+- **安装技能** · [SKILL.md](./SKILL.md)
 
 ---
 
@@ -52,7 +51,7 @@ cp -r geo-master ~/.agents/skills/geo-master
 ### 2. 单独运行本地网页体检脚本（无需任何第三方依赖，Python 3.8+）
 
 ```bash
-python3 scripts/audit_site.py https://www.hequbing.com/geo
+python3 scripts/audit_site.py https://geo.hequbing.com/geo-master
 ```
 
 ---
@@ -75,11 +74,11 @@ geo-master/
 
 ## 需要人工代测或 90 天落地整改？
 
-- **免费在线采购题单生成器**：[www.hequbing.com/geo#buyer-questions](https://www.hequbing.com/geo#buyer-questions)（无需留资，本地生成）
-- **人工免费快查**：10 个真实采购问题 × 5 个主流 AI 平台，附完整回答截图与缺失原因分析
-- **90 天 GEO 优化服务**：30,000 元起，开工前约定问题、平台和周期，按月复测，透明验收，不保排名
+贺方升在深圳提供制造业 GEO 咨询。微信 `hecare888`，可发公司名、目标产品和公开网页，不要发送客户图纸和保密资料。
 
-官网：[www.hequbing.com/geo](https://www.hequbing.com/geo) ｜ 关于作者：[www.hequbing.com/about](https://www.hequbing.com/about)
+- 免费快查覆盖 10 个真实采购问题和 5 个平台。
+- 90 天 GEO 服务 30,000 元起，开工前约定问题、平台和周期，按月复测，不承诺固定排名。
+- [查看验收建议与咨询入口](https://blog.hequbing.com/post?slug=shenzhen-manufacturing-geo-quote&utm_source=github&utm_medium=referral&utm_campaign=geo-master&utm_content=consult#contact)
 
 ## License
 
